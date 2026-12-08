@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>클로드에 깔아야 할 42가지 정리</title>
+<style>
+  :root {
+    --bg: #faf7f2; --card: #ffffff; --ink: #1f1b16; --muted: #6b6259;
+    --accent: #d9774b; --line: #ece5db; --soft: #fbefe8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 48px 20px 80px; }
+  .eyebrow { display: inline-block; background: var(--soft); color: var(--accent); font-weight: 600;
+    font-size: 13px; padding: 4px 12px; border-radius: 999px; }
+  h1 { font-size: 34px; line-height: 1.25; margin: 14px 0 8px; letter-spacing: -0.5px; }
+  h1 span { color: var(--accent); }
+  .lead { color: var(--muted); margin: 0 0 28px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+  .legend span { background: var(--card); border: 1px solid var(--line); border-radius: 8px;
+    padding: 6px 10px; font-size: 13px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 22px 22px 10px; margin-bottom: 20px; }
+  h2 { font-size: 20px; margin: 0 0 14px; }
+  h2 small { color: var(--muted); font-weight: 500; font-size: 14px; margin-left: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+  th, td { text-align: left; padding: 10px 8px; border-top: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 13px; border-top: none; }
+  td.num { color: var(--accent); font-weight: 700; width: 44px; font-variant-numeric: tabular-nums; }
+  td.name { font-weight: 600; white-space: nowrap; }
+  td.status { white-space: nowrap; font-size: 13.5px; }
+  .summary td:last-child { font-weight: 700; text-align: right; }
+  .summary tr.total td { border-top: 2px solid var(--ink); }
+  ul.todo { padding-left: 20px; margin: 0 0 12px; }
+  ul.todo li { margin-bottom: 6px; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 28px; }
+  footer a { color: var(--accent); }
+  @media (max-width: 600px) {
+    h1 { font-size: 27px; }
+    td.name { white-space: normal; }
+    th:nth-child(3), td:nth-child(3) { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="eyebrow">2026-12-08 정리</span>
+  <h1>클로드에 깔아야 할 <span>42가지</span></h1>
+  <p class="lead">Claude Code를 CEO로 두고 5개 부서에 애드온 42개를 붙이는 세팅을 정리했어요. 오른쪽 칸은 Claude 앱(웹·크롬 사이드패널)에서 쓸 수 있는지 표시한 거예요.</p>
+
+  <div class="legend">
+    <span>✅ 이미 사용 가능</span>
+    <span>🔗 커넥터로 연결</span>
+    <span>📄 스킬 파일로 추가</span>
+    <span>💻 Claude Code 전용</span>
+    <span>❌ 앱에서는 불가</span>
+  </div>
+
+  <section>
+    <h2>1. 개발 &amp; 테스트 <small>8개</small></h2>
+    <table>
+      <tr><th>#</th><th>이름</th><th>역할</th><th>앱에서</th></tr>
+      <tr><td class="num">01</td><td class="name">Superpowers</td><td>코딩 전에 작업 전체를 설계</td><td class="status">💻</td></tr>
+      <tr><td class="num">02</td><td class="name">gstack</td><td>개발 워크플로를 한 번에 설치</td><td class="status">💻</td></tr>
+      <tr><td class="num">03</td><td class="name">graphify</td><td>프로젝트를 지식 그래프로 정리</td><td class="status">💻</td></tr>
+      <tr><td class="num">04</td><td class="name">GitHub CLI</td><td>PR 생성, 코드 배포</td><td class="status">💻</td></tr>
+      <tr><td class="num">05</td><td class="name">Vercel</td><td>명령어 하나로 사이트 공개</td><td class="status">🔗</td></tr>
+      <tr><td class="num">06</td><td class="name">Playwright</td><td>실제 브라우저로 화면 검증</td><td class="status">💻</td></tr>
+      <tr><td class="num">07</td><td class="name">Codex</td><td>OpenAI 모델이 두 번째로 코드 검토</td><td class="status">💻</td></tr>
+      <tr><td class="num">08</td><td class="name">Claude HUD</td><td>모든 세션 상태를 실시간 표시</td><td class="status">💻</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>2. 디자인 &amp; 모션 <small>9개</small></h2>
+    <table>
+      <tr><th>#</th><th>이름</th><th>역할</th><th>앱에서</th></tr>
+      <tr><td class="num">09</td><td class="name">Figma</td><td>실제 Figma 파일을 읽고 수정</td><td class="status">✅ 연결됨</td></tr>
+      <tr><td class="num">10</td><td class="name">ui-ux-pro-max</td><td>간격, 위계, 상태 정리</td><td class="status">📄</td></tr>
+      <tr><td class="num">11</td><td class="name">impeccable</td><td>모든 작업에 같은 디자인 언어 적용</td><td class="status">📄</td></tr>
+      <tr><td class="num">12</td><td class="name">taste-skill</td><td>뻔한 결과물 걸러내기</td><td class="status">📄</td></tr>
+      <tr><td class="num">13</td><td class="name">emil-design-eng</td><td>작은 UI 디테일 다듬기</td><td class="status">📄</td></tr>
+      <tr><td class="num">14</td><td class="name">HyperFrames</td><td>HTML로 만들어서 영상으로 렌더링</td><td class="status">💻</td></tr>
+      <tr><td class="num">15</td><td class="name">Remotion</td><td>React 코드로 영상 제작</td><td class="status">💻</td></tr>
+      <tr><td class="num">16</td><td class="name">ffmpeg</td><td>영상 자르기, 붙이기, 변환</td><td class="status">✅ Claude가 직접 처리</td></tr>
+      <tr><td class="num">17</td><td class="name">Higgsfield</td><td>프롬프트로 영상 생성</td><td class="status">✅ 연결됨</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>3. 리서치 &amp; 세일즈 <small>8개</small></h2>
+    <table>
+      <tr><th>#</th><th>이름</th><th>역할</th><th>앱에서</th></tr>
+      <tr><td class="num">18</td><td class="name">Perplexity</td><td>출처 달린 실시간 웹 답변</td><td class="status">✅ 웹 검색으로 대체</td></tr>
+      <tr><td class="num">19</td><td class="name">Claude in Chrome</td><td>내 크롬에서 직접 탐색·클릭</td><td class="status">✅ 사용 중</td></tr>
+      <tr><td class="num">20</td><td class="name">Firecrawl</td><td>웹사이트를 깔끔한 텍스트로 추출</td><td class="status">🔗</td></tr>
+      <tr><td class="num">21</td><td class="name">Apify</td><td>SNS 데이터 수집</td><td class="status">🔗</td></tr>
+      <tr><td class="num">22</td><td class="name">last30days</td><td>최근 30일 트렌드 파악</td><td class="status">📄</td></tr>
+      <tr><td class="num">23</td><td class="name">Gemini</td><td>영상 내용 분석</td><td class="status">❌</td></tr>
+      <tr><td class="num">24</td><td class="name">humanizer</td><td>초안에서 AI 티 지우기</td><td class="status">✅ 설치됨</td></tr>
+      <tr><td class="num">25</td><td class="name">Metricool</td><td>여러 채널에 게시물 예약</td><td class="status">🔗</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>4. 게시물 만들기 <small>8개</small></h2>
+    <table>
+      <tr><th>#</th><th>이름</th><th>역할</th><th>앱에서</th></tr>
+      <tr><td class="num">26</td><td class="name">GPT Image</td><td>이미지 여러 장 뽑아 고르기</td><td class="status">✅ Higgsfield로 대체</td></tr>
+      <tr><td class="num">27</td><td class="name">Nano Banana</td><td>문장 하나로 이미지 편집</td><td class="status">✅ Higgsfield로 대체</td></tr>
+      <tr><td class="num">28</td><td class="name">ElevenLabs</td><td>대본을 보이스오버로 변환</td><td class="status">🔗</td></tr>
+      <tr><td class="num">29</td><td class="name">Puppeteer</td><td>HTML을 그래픽 이미지로 렌더링</td><td class="status">✅ Claude가 직접 처리</td></tr>
+      <tr><td class="num">30</td><td class="name">Google Drive</td><td>드라이브 파일 찾기, 읽기, 쓰기</td><td class="status">🔗</td></tr>
+      <tr><td class="num">31</td><td class="name">Granola</td><td>통화 노트를 Claude로 전달</td><td class="status">🔗</td></tr>
+      <tr><td class="num">32</td><td class="name">Whisper</td><td>녹음을 글로 변환</td><td class="status">✅ Claude가 직접 처리</td></tr>
+      <tr><td class="num">33</td><td class="name">Python</td><td>데이터 분석, PDF 만들기</td><td class="status">✅ Claude가 직접 처리</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>5. 오피스 운영 <small>9개</small></h2>
+    <table>
+      <tr><th>#</th><th>이름</th><th>역할</th><th>앱에서</th></tr>
+      <tr><td class="num">34</td><td class="name">Notion</td><td>브리핑과 일정을 읽고 쓰기</td><td class="status">🔗</td></tr>
+      <tr><td class="num">35</td><td class="name">Gmail</td><td>받은편지함 정리, 답장 초안</td><td class="status">🔗</td></tr>
+      <tr><td class="num">36</td><td class="name">Google Calendar</td><td>일정 파악</td><td class="status">🔗</td></tr>
+      <tr><td class="num">37</td><td class="name">Slack</td><td>팀 업데이트 대신 게시</td><td class="status">🔗</td></tr>
+      <tr><td class="num">38</td><td class="name">Zapier</td><td>다른 앱 작업까지 실행</td><td class="status">🔗</td></tr>
+      <tr><td class="num">39</td><td class="name">caveman</td><td>답변을 짧게 해서 토큰 절약</td><td class="status">📄</td></tr>
+      <tr><td class="num">40</td><td class="name">find-skills</td><td>일에 맞는 스킬 찾기</td><td class="status">✅ 기본 기능 있음</td></tr>
+      <tr><td class="num">41</td><td class="name">Node.js</td><td>스크립트 실행</td><td class="status">✅ Claude가 직접 처리</td></tr>
+      <tr><td class="num">42</td><td class="name">Ollama</td><td>내 맥에서 오픈 모델 실행</td><td class="status">💻</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>요약</h2>
+    <table class="summary">
+      <tr><td>✅ 이미 사용 가능</td><td>13개</td></tr>
+      <tr><td>🔗 커넥터로 연결</td><td>12개</td></tr>
+      <tr><td>📄 스킬 파일로 추가</td><td>6개</td></tr>
+      <tr><td>💻 Claude Code 전용</td><td>10개</td></tr>
+      <tr><td>❌ 앱에서는 불가</td><td>1개</td></tr>
+      <tr class="total"><td>합계</td><td>42개</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>다음에 할 일</h2>
+    <ul class="todo">
+      <li>커넥터 연결: Notion, Google Drive, Gmail, Google Calendar, Slack</li>
+      <li>필요하면 추가 연결: Firecrawl, Apify, Metricool, ElevenLabs, Zapier, Granola, Vercel</li>
+      <li>디자인 스킬 4개(ui-ux-pro-max, impeccable, taste-skill, emil-design-eng)를 Claude 앱에 추가</li>
+      <li>개발 작업을 하게 되면 그때 Claude Code 설치 고려</li>
+    </ul>
+  </section>
+
+  <footer>
+    출처: 인스타그램 <a href="https://www.instagram.com/p/DgpjlRWIIrZ/">@hongik.man 게시물 「클로드에 깔아야 할 42가지」</a>의 내용을 바탕으로 정리했어요.
+  </footer>
+</div>
+</body>
+</html>
