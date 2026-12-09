@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>인스타에서 주목받는 AI 레포·스킬, 초보자용 정리</title>
+<title>인스타에서 주목받는 AI 레포·스킬 + AI 티 안 나는 디자인, 초보자용 정리</title>
 <style>
   :root {
     --bg: #faf7f2; --card: #ffffff; --ink: #1f1b16; --muted: #6b6259;
@@ -92,7 +92,7 @@
 <div class="wrap">
   <span class="eyebrow">2026-12-09 정리 · 초보자용</span>
   <h1>인스타에서 주목받는 <span>AI 레포·스킬</span>, 무엇이고 어떻게 쓰나</h1>
-  <p class="lead">각 게시물 바로 아래에 인스타 원본(피드 카드뉴스는 넘겨 보기, 릴스는 재생)과 주소를 붙였어요. 받은 인스타 링크 10개 중 AI 관련 9개를 피드 글과 영상·카드 이미지까지 확인하고, 깃허브와 관련 기사로 다시 조사했어요. 항목마다 <b>무엇인지 → 언제 필요한지 → 어디서 쓰는지 → 없을 때와 있을 때 차이 → 왜 뜨는지 → 초보자가 따라 하는 법</b> 순서로 정리했어요. (중국 무비자 게시물은 AI와 관련이 없어서 뺐어요.)</p>
+  <p class="lead"><b>PART 2</b>에는 "AI 티 나는 디자인"을 피하는 법을 다룬 인스타 게시물 9개를 따로 모았어요. 각 게시물 바로 아래에 인스타 원본(피드 카드뉴스는 넘겨 보기, 릴스는 재생)과 주소를 붙였어요. 받은 인스타 링크 10개 중 AI 관련 9개를 피드 글과 영상·카드 이미지까지 확인하고, 깃허브와 관련 기사로 다시 조사했어요. 항목마다 <b>무엇인지 → 언제 필요한지 → 어디서 쓰는지 → 없을 때와 있을 때 차이 → 왜 뜨는지 → 초보자가 따라 하는 법</b> 순서로 정리했어요. (중국 무비자 게시물은 AI와 관련이 없어서 뺐어요.)</p>
 
   <!-- 용어 -->
   <section id="terms">
@@ -132,6 +132,7 @@
     <a href="#p7"><b>⑺ 클로드 명령어 6개</b><span>@ai.trend.kr · 난이도 ★★★</span></a>
     <a href="#p8"><b>⑻ 영상 만드는 무료 레포 8개</b><span>@sdk.kim.builds · 난이도 ★★★</span></a>
     <a href="#p9"><b>⑼ OpenResearch 연구 작업공간</b><span>@woorim_log · 난이도 ★★★★</span></a>
+    <a href="#slop"><b>PART 2 · AI 티 나는 디자인 피하기</b><span>인스타 게시물 9개 · 자가진단</span></a>
     <a href="#why"><b>★ 왜 이런 게시물이 뜨나</b><span>인스타 알고리즘과 공통 패턴</span></a>
   </div>
   <p class="note" style="margin-bottom:24px">난이도 ★ = 앱에서 바로 · ★★ = 스킬 넣기 · ★★★ = Claude Code 설치 · ★★★★ = 별도 프로그램 설치</p>
@@ -585,6 +586,201 @@
     <p class="warn">연구 주제가 없는 초보자라면 지금 당장은 ⑶ 노트북LM 방법이 더 쉬워요. 여기서 말하는 "실험"은 코드 분석이라 실제 실험실 실험을 대신해 주지는 않아요.</p>
   </section>
 
+  <!-- ===== PART 2 ===== -->
+  <section id="slop">
+    <span class="eyebrow">PART 2</span>
+    <h2 style="margin-top:10px">AI 티 나는 디자인(AI 슬롭) 피하기 — 인스타 게시물 9개</h2>
+    <p>"AI 슬롭(slop)"은 AI가 만든 티가 확 나는 뻔한 결과물을 부르는 말이에요. 인스타에서 이 문제를 다룬 게시물을 찾아 캡션과 관련 레포까지 확인했어요. 해결 방법은 크게 세 갈래예요.</p>
+    <h3>이런 게 보이면 "AI 티"예요 (자가진단)</h3>
+    <ul>
+      <li>보라·분홍 그라데이션 배경, 숫자나 글자에 번지는 빛(글로우)</li>
+      <li>아이콘 대신 이모지, 모든 카드가 둥근 모서리 + 테두리</li>
+      <li>"✨ 손쉽게 시작하세요 🚀" 같은 과장된 문구, 근거 없는 숫자·후기</li>
+      <li>똑같은 크기의 카드 3개가 나란히, 어디가 중요한지 모르겠는 화면</li>
+      <li>움직임이 하나도 없거나, 반대로 모든 게 다 움직이는 화면</li>
+    </ul>
+    <table>
+      <tr><th>갈래</th><th>방법</th><th>게시물</th></tr>
+      <tr><td class="name">A. 다 만든 뒤 고치기</td><td>AI 티를 찾아 고쳐 주는 스킬·모델</td><td><a href="#d1">언슬롭</a> · <a href="#d2">Stageshow</a> · <a href="#d3">멩투 스킬 75개</a> · <a href="#d4">Juice-1</a></td></tr>
+      <tr><td class="name">B. 시작부터 다르게</td><td>명세서와 레퍼런스를 먼저 정하기</td><td><a href="#d5">의도·규칙·수치</a> · <a href="#d6">oh-my-design</a> · <a href="#d7">레퍼런스 사이트 6곳</a></td></tr>
+      <tr><td class="name">C. 움직임 더하기</td><td>효과 이름과 컴포넌트 사이트 알기</td><td><a href="#d8">효과 컴포넌트 사이트</a> · <a href="#d9">웹 효과 이름 20개</a></td></tr>
+    </table>
+    <div class="why"><b>초보자 추천 순서</b> — ① 아래 자가진단으로 내 화면 점검 → ② <a href="#d5">명세 방법(D5)</a>으로 요청을 다시 쓰기 → ③ <a href="#d7">레퍼런스(D7)</a> 하나 골라 붙이기 → ④ 그래도 티가 나면 <a href="#d1">언슬롭(D1)</a>으로 고치기. ①~③은 클로드 앱만 있으면 돼요.</div>
+  </section>
+
+  <section id="d1">
+    <h2>D1. 언슬롭(unslop) — AI 티를 찾아서 고쳐 주는 스킬</h2>
+    <p class="meta">@gukbi.ai · 좋아요 151 · 댓글 473 · "언슬롭" 댓글 → DM</p>
+    <figure class="ig">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DgeHQ89hoTG/?utm_source=ig_embed" data-instgrm-version="14"><a href="https://www.instagram.com/p/DgeHQ89hoTG/">인스타그램에서 게시물 보기</a></blockquote>
+      <figcaption>주소: <a href="https://www.instagram.com/p/DgeHQ89hoTG/">https://www.instagram.com/p/DgeHQ89hoTG/</a></figcaption>
+    </figure>
+    <div class="badges"><span class="b lv">난이도 ★★</span><span class="b cc">Claude Code</span><span class="b">무료 (CC BY 4.0)</span></div>
+    <p class="oneline">이미 만든 화면을 체크리스트로 검사해서 AI 티 나는 부분을 디자이너처럼 고쳐 주는 스킬이에요.</p>
+    <ul>
+      <li><b>무엇:</b> 디자이너 Damir Sokolovsky(@heydamir)가 만든 <a href="https://github.com/heydamir/unslop">heydamir/unslop</a>. 리액트·HTML·CSS 화면, 대시보드, 랜딩 페이지에 쓸 수 있어요.</li>
+      <li><b>게시물의 실험:</b> 클로드가 만든 꽃집 대시보드를 체크리스트로 검사한 뒤 간격·색·아이콘·문구를 9단계로 고쳤고, 색은 장미색 하나만 중요한 곳에 남겼대요. 고쳐지는 과정은 9.2초 영상으로 뽑혔고, 클로드 코드로 약 13분 걸렸어요.</li>
+      <li><b>언제:</b> 바이브코딩으로 만든 화면이 "어딘가 AI 같은데 뭘 고쳐야 할지 모를 때".</li>
+    </ul>
+    <h3>초보자는 이렇게</h3>
+    <ol>
+      <li>Claude Code에서 <code>/plugin marketplace add heydamir/unslop</code> → <code>/plugin install unslop@heydamir</code></li>
+      <li>고칠 화면이 있는 폴더에서 "이 화면 unslop 해 줘"라고 요청해요.</li>
+      <li>Claude Code가 없다면 awesomeclaude.ai의 unslop 페이지에서 체크리스트만 눌러 보고, 나온 수정 문장을 클로드 앱에 붙여 넣어도 돼요.</li>
+    </ol>
+    <p class="note">라이선스가 CC BY 4.0이라 스킬을 고쳐 쓰거나 나눌 때 만든 사람 표시를 남겨야 해요.</p>
+  </section>
+
+  <section id="d2">
+    <h2>D2. Stageshow — X 디자인 총괄이 공개한 "화면 다듬기" 스킬</h2>
+    <p class="meta">@prompt_what · 좋아요 1,820 · 댓글 2,244 · 팔로우 후 DM "스킬"</p>
+    <figure class="ig">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DfTKj82k9Lg/?utm_source=ig_embed" data-instgrm-version="14"><a href="https://www.instagram.com/p/DfTKj82k9Lg/">인스타그램에서 게시물 보기</a></blockquote>
+      <figcaption>주소: <a href="https://www.instagram.com/p/DfTKj82k9Lg/">https://www.instagram.com/p/DfTKj82k9Lg/</a></figcaption>
+    </figure>
+    <div class="badges"><span class="b lv">난이도 ★★</span><span class="b cc">Claude Code·Codex·Gemini</span><span class="b">무료</span></div>
+    <p class="oneline">디자이너가 손으로 내리던 작은 결정들을 적어 둔 스킬이에요. 너무 빽빽하거나, 텅 비었거나, 캡처처럼 갇혀 보이는 화면을 찾아 다듬어요.</p>
+    <ul>
+      <li><b>특징:</b> 다 만든 화면을 영상으로 찍어 보고 4px 튀는 움직임까지 스스로 고친다고 소개돼요.</li>
+      <li><b>언제:</b> 서비스 소개 화면, 앱 데모 영상을 "프로가 만든 것처럼" 다듬고 싶을 때.</li>
+      <li><b>요령:</b> 만든 사람도 보통 몇 번은 다시 부탁한다고 해요. 한 번에 다 고치라고 하지 말고 "여백만", "카드 배치만"처럼 작게 나눠 부탁하세요.</li>
+    </ul>
+    <p class="note">설치 명령어와 저장소 주소는 게시물 DM 자료로만 안내돼 있어서, 공식 주소를 확인한 뒤 설치하세요.</p>
+  </section>
+
+  <section id="d3">
+    <h2>D3. 멩투(Meng To)의 디자인 스킬 라이브러리</h2>
+    <p class="meta">@trenddalkak.ai · 좋아요 2,130 · 댓글 7,714 · 아무 댓글 → DM</p>
+    <figure class="ig">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DajXgOPgeAS/?utm_source=ig_embed" data-instgrm-version="14"><a href="https://www.instagram.com/p/DajXgOPgeAS/">인스타그램에서 게시물 보기</a></blockquote>
+      <figcaption>주소: <a href="https://www.instagram.com/p/DajXgOPgeAS/">https://www.instagram.com/p/DajXgOPgeAS/</a></figcaption>
+    </figure>
+    <div class="badges"><span class="b lv">난이도 ★★</span><span class="b cc">Claude Code·Codex·Cursor</span><span class="b">무료 (MIT)</span></div>
+    <p class="oneline">Design+Code 창업자 멩투가 공개한 웹디자인 스킬 모음 <a href="https://github.com/MengTo/Skills">MengTo/Skills</a>예요. 이 파트에서 댓글이 가장 많은 게시물이에요.</p>
+    <ul>
+      <li><b>핵심 스킬:</b> <code>video-to-superprompt</code> — 마음에 드는 사이트의 화면 녹화 영상을 넣으면 레이아웃·움직임·색·구현 방법까지 아주 자세한 프롬프트로 바꿔 줘요. 이름 그대로 <code>no-ai-design-slop</code> 스킬도 들어 있어요.</li>
+      <li><b>언제:</b> "이 사이트처럼 만들고 싶은데 말로 설명이 안 될 때".</li>
+      <li><b>게시물이 밝힌 한계:</b> 인물 사진이 들어간 화보형 영상은 결과가 블록 도형으로 뭉개졌대요. 실제 사진 주소를 프롬프트에 직접 넣어 보완해야 해요.</li>
+    </ul>
+    <div class="prompt"><span class="label">설치 (Claude Code)</span><button onclick="cp(this)">복사</button>npx skills add https://github.com/MengTo/Skills --skill video-to-superprompt</div>
+  </section>
+
+  <section id="d4">
+    <h2>D4. Juice-1 — "디자인 취향"을 학습한 AI 모델</h2>
+    <p class="meta">@trenddalkak.ai · 좋아요 1,043 · 댓글 1,822</p>
+    <figure class="ig">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DgoaWO4o_dm/?utm_source=ig_embed" data-instgrm-version="14"><a href="https://www.instagram.com/p/DgoaWO4o_dm/">인스타그램에서 게시물 보기</a></blockquote>
+      <figcaption>주소: <a href="https://www.instagram.com/p/DgoaWO4o_dm/">https://www.instagram.com/p/DgoaWO4o_dm/</a></figcaption>
+    </figure>
+    <div class="badges"><span class="b lv">난이도 ★★</span><span class="b">웹 앱·API·플러그인</span><span class="b">리서치 프리뷰</span></div>
+    <p class="oneline">글 대신 디자인 결정을 하도록 훈련됐다는 모델이에요. 원하는 페이지를 말로 설명하면 완성된 HTML 페이지를 돌려줘요.</p>
+    <ul>
+      <li><b>누가:</b> MagicPath의 Pietro Schirano(@skirano)가 12월 4일 리서치 프리뷰로 공개했어요.</li>
+      <li><b>쓰는 법:</b> 클로드 같은 에이전트에 플러그인으로 붙여서, 디자인은 Juice에게 받고 클로드가 그걸로 만드는 방식을 만든 사람이 가장 추천해요. (tryjuice.ai)</li>
+      <li><b>주의:</b> "AI 티 없는 결과 92%, 다음 모델 67%"라는 수치는 만든 쪽의 자체 벤치마크예요. 게시물도 참고용으로만 보라고 적었어요.</li>
+    </ul>
+  </section>
+
+  <section id="d5">
+    <h2>D5. AI 티 안 나는 사이트를 위한 요청법 — 의도·규칙·수치</h2>
+    <p class="meta">@studio.nutty · 좋아요 1,360 · 댓글 1,261</p>
+    <figure class="ig">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DeeLFrCBvZk/?utm_source=ig_embed" data-instgrm-version="14"><a href="https://www.instagram.com/p/DeeLFrCBvZk/">인스타그램에서 게시물 보기</a></blockquote>
+      <figcaption>주소: <a href="https://www.instagram.com/p/DeeLFrCBvZk/">https://www.instagram.com/p/DeeLFrCBvZk/</a></figcaption>
+    </figure>
+    <div class="badges"><span class="b lv">난이도 ★</span><span class="b app">클로드 앱에서 바로</span><span class="b">무료</span></div>
+    <p class="oneline">무작정 "멋지게 만들어 줘"라고 하지 말고, 만들기 전에 짧은 명세서를 쓰라는 방법이에요. 도구 설치 없이 오늘 바로 쓸 수 있어서 초보자에게 가장 추천해요.</p>
+    <ol>
+      <li><b>의도·규칙·수치 나누기</b> — 의도와 규칙은 내가 정하고, 정확한 숫자(좌표, 속도, 화면 너비 기준)는 AI가 채우게 해요.</li>
+      <li><b>한 줄 컨셉</b> — "[누구]를 위한 [어떤 사이트]. 핵심 경험은 [인터랙션]. 느낌은 [형용사 3개]."</li>
+      <li><b>"좋다"를 단어로 바꾸기</b> — "깔끔하다" → "3단 배치, 넓은 여백, 카드와 박스 없음"처럼 화면 요소로 설명해요.</li>
+      <li><b>명세 만들기</b> — 만들 것과 <b>만들지 않을 것</b>을 먼저 적어요.</li>
+    </ol>
+    <div class="prompt"><span class="label">클로드 앱에 그대로 써 보기</span><button onclick="cp(this)">복사</button>## 한 줄 컨셉
+[AI 초보자]를 위한 [AI 강의 소개 사이트]. 핵심 경험은 [스크롤하면 강의 결과물이 한 장씩 넘어가는 것]. 느낌은 [따뜻함, 차분함, 믿음직함].
+
+## 의도
+처음 온 사람이 3초 안에 "나도 할 수 있겠다"고 느끼게.
+
+## 규칙
+* 레이아웃: 2단 배치, 넓은 여백, 카드 테두리 없음
+* 색: 아이보리 바탕 + 포인트 색 1개만
+* 만들지 않을 것: 보라색 그라데이션, 이모지 아이콘, 글로우 효과, 가짜 후기·숫자
+
+## 수치
+화면 너비 기준, 애니메이션 속도 같은 숫자는 네가 정하고, 정한 값을 표로 알려 줘.</div>
+  </section>
+
+  <section id="d6">
+    <h2>D6. oh-my-design — 실제 기업 디자인 시스템을 클로드에게 주기</h2>
+    <p class="meta">@ai_sync_club · 좋아요 249 · 댓글 1,426 · "디자인" 댓글 → DM</p>
+    <figure class="ig">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dcz8_HroLpm/?utm_source=ig_embed" data-instgrm-version="14"><a href="https://www.instagram.com/p/Dcz8_HroLpm/">인스타그램에서 게시물 보기</a></blockquote>
+      <figcaption>주소: <a href="https://www.instagram.com/p/Dcz8_HroLpm/">https://www.instagram.com/p/Dcz8_HroLpm/</a></figcaption>
+    </figure>
+    <div class="badges"><span class="b lv">난이도 ★★</span><span class="b app">웹 빌더는 바로</span><span class="b cc">스킬 설치는 Claude Code</span><span class="b">무료</span></div>
+    <p class="oneline">어디를 참고할지 정해 주지 않으면 클로드는 가장 무난한 화면을 그려요. 그래서 실제 회사의 디자인 규칙을 참고 자료로 주는 방법이에요.</p>
+    <ul>
+      <li><b>무엇:</b> 한국 개발자가 만든 오픈소스 <a href="https://github.com/kwakseongjae/oh-my-design">kwakseongjae/oh-my-design</a>. 토스·카카오·당근·배민 같은 국내 서비스와 Stripe·Notion·Apple 같은 해외 서비스의 디자인 규칙을 <code>DESIGN.md</code> 파일로 정리해 수백 개 담아 뒀어요.</li>
+      <li><b>게시물의 핵심 팁:</b> 캡처만 던지지 말고 <b>"가져오지 말 것"</b>을 같이 적어야 남의 브랜드 색까지 따라오지 않아요.</li>
+      <li><b>초보자는:</b> <a href="https://oh-my-design.kr/builder">oh-my-design.kr 빌더</a>에서 느낌이 비슷한 서비스를 고르고, 색·모서리를 조절해 <code>DESIGN.md</code>를 내려받아 클로드에 첨부하면 돼요. 설치가 필요 없어요.</li>
+    </ul>
+    <div class="prompt"><span class="label">DESIGN.md를 첨부하고</span><button onclick="cp(this)">복사</button>첨부한 DESIGN.md의 간격·글꼴 크기·모서리 규칙을 따라 [내 서비스] 첫 화면을 만들어 줘.
+가져오지 말 것: 이 회사의 로고, 브랜드 색, 서비스 이름과 문구.
+색은 [내 브랜드 색]으로 바꿔 줘.</div>
+  </section>
+
+  <section id="d7">
+    <h2>D7. AI 결과물이 비슷하다면 레퍼런스부터 — 사이트 6곳</h2>
+    <p class="meta">@elliecostudio · 좋아요 441 · 댓글 557 · "ai" 댓글 → DM</p>
+    <figure class="ig">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dd7wVcrk0S2/?utm_source=ig_embed" data-instgrm-version="14"><a href="https://www.instagram.com/p/Dd7wVcrk0S2/">인스타그램에서 게시물 보기</a></blockquote>
+      <figcaption>주소: <a href="https://www.instagram.com/p/Dd7wVcrk0S2/">https://www.instagram.com/p/Dd7wVcrk0S2/</a></figcaption>
+    </figure>
+    <div class="badges"><span class="b lv">난이도 ★</span><span class="b app">브라우저만 있으면</span><span class="b">무료</span></div>
+    <p class="oneline">프롬프트를 바꾸기 전에 참고할 그림(레퍼런스)부터 바꾸라는 게시물이에요.</p>
+    <table>
+      <tr><th>사이트</th><th>이럴 때</th></tr>
+      <tr><td class="name">Cosmos</td><td>전체 분위기(무드) 잡기</td></tr>
+      <tr><td class="name">Savee</td><td>그래픽·포스터 참고</td></tr>
+      <tr><td class="name">Fonts In Use</td><td>실제로 쓰인 글꼴 조합 보기</td></tr>
+      <tr><td class="name">Mobbin</td><td>앱 화면(UI) 참고</td></tr>
+      <tr><td class="name">DIELINE</td><td>패키지 디자인</td></tr>
+      <tr><td class="name">Mockupworld</td><td>결과물을 보여 줄 목업</td></tr>
+    </table>
+    <p class="note">찾은 레퍼런스는 D5 방법처럼 "무엇이 좋은지"를 단어로 바꿔서 클로드에 전달하세요.</p>
+  </section>
+
+  <section id="d8">
+    <h2>D8. AI 홈페이지가 티 나는 이유는 "움직임이 없어서" — 효과 컴포넌트 사이트</h2>
+    <p class="meta">@ai_leeseul · 좋아요 301 · 댓글 625 · "효과" 댓글 → DM</p>
+    <figure class="ig">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DeoHZV4jFgY/?utm_source=ig_embed" data-instgrm-version="14"><a href="https://www.instagram.com/p/DeoHZV4jFgY/">인스타그램에서 게시물 보기</a></blockquote>
+      <figcaption>주소: <a href="https://www.instagram.com/p/DeoHZV4jFgY/">https://www.instagram.com/p/DeoHZV4jFgY/</a></figcaption>
+    </figure>
+    <div class="badges"><span class="b lv">난이도 ★★</span><span class="b">대부분 무료</span></div>
+    <p class="oneline">이미 만들어진 움직이는 효과(컴포넌트)를 가져다 쓰는 사이트 모음이에요. 앞의 ⑷번 "라이브러리 스킬"과 같은 생각이에요.</p>
+    <ul>
+      <li><b>소개된 곳:</b> Origin UI(오리진킷), React Bits, Magic UI, Aceternity UI, 21st.dev, Unicorn Studio</li>
+      <li><b>게시물의 원칙:</b> 효과는 <b>한 화면에 1~2개</b>면 충분해요. 다 넣으면 오히려 AI 티가 나요.</li>
+      <li><b>초보자는:</b> 사이트에서 마음에 드는 효과의 이름이나 주소를 복사해 "이 효과를 내 히어로 섹션에 하나만 넣어 줘"라고 요청하세요.</li>
+    </ul>
+  </section>
+
+  <section id="d9">
+    <h2>D9. 웹사이트에서 본 그 효과, 이름 20개</h2>
+    <p class="meta">@aewon.studio · 좋아요 138 · 댓글 166</p>
+    <figure class="ig">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Df9My7ZPFG9/?utm_source=ig_embed" data-instgrm-version="14"><a href="https://www.instagram.com/p/Df9My7ZPFG9/">인스타그램에서 게시물 보기</a></blockquote>
+      <figcaption>주소: <a href="https://www.instagram.com/p/Df9My7ZPFG9/">https://www.instagram.com/p/Df9My7ZPFG9/</a></figcaption>
+    </figure>
+    <div class="badges"><span class="b lv">난이도 ★</span><span class="b app">클로드 앱에서 바로</span><span class="b">무료</span></div>
+    <p class="oneline">"옆으로 계속 흘러가는 그거" 대신 "마키(Marquee)"라고 말하면 AI가 정확히 만들어 준다는 용어집이에요. 작성자가 클로드 Opus·Sonnet으로 하나씩 직접 테스트했대요.</p>
+    <p>이미지 트레일 · 3D 캐러셀 · 스태킹 카드 · 호리즌털 스크롤 · 히어로 섹션 · 패럴랙스 · 페이지 트랜지션 · 마키 · 틸트 카드 · 벤토 그리드 · 카운트 업 · 아코디언 · 스크롤 리빌 · 마스크 리빌 · 마그네틱 버튼 · 익스팬딩 패널 · 스티키 스크롤 등</p>
+    <p class="note">PART 1의 ⑵ 커서 효과 9가지와 함께 보면 웹 효과 어휘가 거의 다 채워져요.</p>
+  </section>
+
+
   <!-- why -->
   <section id="why">
     <h2>★ 왜 이런 게시물이 인스타에서 뜨나</h2>
@@ -628,6 +824,7 @@
       <li><a href="https://dev.to/recca0120/from-functional-to-stunning-a-walkthrough-of-web-design-skill-23f7">DEV — From functional to stunning (AI 프론트엔드 티 목록)</a></li>
       <li><a href="https://www.mindstudio.ai/blog/claude-code-insights-command-workflow-audit">MindStudio — How to use /insights in Claude Code</a> · <a href="https://dev.to/williamwangai/after-powerup-10-skills-tools-to-level-up-each-claude-code-lesson-436g">DEV — /powerup</a></li>
       <li><a href="https://alphasignal.ai/repo/alphaxiv-opens-openresearch-turning-coding-agents-into-autonomous-scientists">AlphaSignal — alphaXiv opens OpenResearch</a> · <a href="https://aitoolly.com/ai-news/article/2026-09-19-alphaxiv-launches-openresearch-on-github-trending-to-transform-ai-coding-agents-into-research-assist">AIToolly — OpenResearch on GitHub Trending</a></li>
+      <li><a href="https://github.com/heydamir/unslop">heydamir/unslop</a> · <a href="https://awesomeclaude.ai/unslop">awesomeclaude.ai — Unslop</a> · <a href="https://github.com/MengTo/Skills">MengTo/Skills</a> · <a href="https://github.com/kwakseongjae/oh-my-design">kwakseongjae/oh-my-design</a> · <a href="https://notes.nicolasdeville.com/ai/juice/">Juice-1 소개 노트</a></li>
       <li><a href="https://manychat.com/blog/the-ultimate-guide-for-instagram-comment-automation/">ManyChat — Instagram comment automation guide</a> · <a href="https://sproutsocial.com/insights/Instagram-algorithm/">Sprout Social — Instagram algorithm 2026</a></li>
     </ol>
     <a href="index.html">← 클로드에 깔아야 할 42가지 정리</a> · <a href="design-skills.html">AI 디자인 재료 MCP 10개 정리</a>
